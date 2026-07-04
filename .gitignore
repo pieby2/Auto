@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDEs
+.idea/
+.vscode/
+
+# Large files & Data
+outputs/*.pth
+outputs/*.pt
+*.pth
+*.pt
+data/*.csv
+data/*.json
+
+# System
+.DS_Store
+Thumbs.db
